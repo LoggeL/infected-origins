@@ -1,0 +1,250 @@
+{
+ "titel": {
+  "datei": "titel",
+  "zeigt": "Lilith im weißen Kittel vor einer dunklen Fliesenwand. Sie sieht auf ihre schwarz geäderte Hand, ihr Schatten fällt groß auf die Wand.",
+  "kamera": "",
+  "licht": "",
+  "w": 1912,
+  "h": 800
+ },
+ "figuren": {
+  "datei": "figuren",
+  "zeigt": "Alle Figuren nebeneinander: Eva im Sessel, Richard, Nora, Frank, Klara, dann Lilith im weißen Kittel, Kessler, Vorständin, Vorstand, Susan, Lia, Daniel und Monica.",
+  "kamera": "",
+  "licht": "",
+  "w": 1912,
+  "h": 520
+ },
+ "regel_taeglich": {
+  "datei": "regel_taeglich",
+  "zeigt": "Ein Glasschälchen mit frischem rotem Blut, ein grüner Pen und ein grüner Tropfen. Dahinter liegen sechs weitere Pens in einer Reihe.",
+  "kamera": "",
+  "licht": "",
+  "w": 900,
+  "h": 1100
+ },
+ "regel_aufhoeren": {
+  "datei": "regel_aufhoeren",
+  "zeigt": "Aus dem Blut in einem Glasschälchen wachsen schwarze Fäden über den Rand auf den Tisch.",
+  "kamera": "",
+  "licht": "",
+  "w": 900,
+  "h": 1100
+ },
+ "regel_zuviel": {
+  "datei": "regel_zuviel",
+  "zeigt": "Ein senkrecht gestelltes Glasschälchen. Das Blut darin ist fest und läuft nicht heraus. Davor liegt eine leere Spritze mit dem Etikett 0,8.",
+  "kamera": "",
+  "licht": "",
+  "w": 900,
+  "h": 1100
+ },
+ "00a": {
+  "datei": "szene_00a",
+  "zeigt": "Richard sitzt nachts allein am Werktisch im Keller und setzt sich einen grün leuchtenden Pen in den nackten Unterarm, vor ihm stehen ein Aschenbecher mit glimmender Zigarette und Rauchfaden, ein Mikrofon und ein laufender Kassettenrekorder mit rotem Licht.",
+  "kamera": "Halbnah von der Seite über den Tisch, Höhe 1,25 m (Augenhöhe im Sitzen), 42 mm, etwa 2 m entfernt. Schärfe auf dem Pen.",
+  "licht": "Nur die Schreibtischlampe mit warmer Birne rechts auf dem Tisch, auf den Arm gerichtet. Hinten links eine sehr schwache Lampe mit blauer Folie, damit der Rücken nicht im Schwarz verschwindet. Der Rauch braucht dunklen Hintergrund.",
+  "w": 1912,
+  "h": 800
+ },
+ "01a": {
+  "datei": "szene_01a",
+  "zeigt": "Abends in der Küche sitzen Klara, Frank mit einem Brot in der Hand und Eva mit Perlenkette unter der warmen Hängelampe am Tisch, Nora beugt sich von links über Klaras Arm und klebt ihr ein Pflaster auf, vorn liegen zwei volle Blutbeutel, im Fenster steht blaue Nacht und rechts dringt Licht aus der angelehnten Kellertür.",
+  "kamera": "Totale, Stativ auf etwa 1,30 m, 38 mm (Vollformat), Blende 2,8, frontal vor dem Tisch, gut 4 m Abstand zu den Figuren. Die Kellertür muss rechts noch ganz im Bild sein.",
+  "licht": "Hängelampe mit warmer Birne tief über dem Tisch (Unterkante etwa 1,60 m) als Hauptlicht. Warmer Baustrahler hinter der Kellertür, Tür nur einen Spalt offen. Blaue Folie oder LED-Panel von außen ans Fenster. Links vorn eine schwache warme Lampe für Noras Rücken und Gesicht.",
+  "w": 1912,
+  "h": 800
+ },
+ "01b": {
+  "datei": "szene_01b",
+  "zeigt": "Ganz nah halten Evas dünne Hände von hinten die Enden einer Perlenkette, die als Bogen vor Klaras Hals und orangerotem Pullover hängt, Klara schaut weg, Evas Gesicht ist unscharf hinter ihrer Schulter zu sehen und im Hintergrund leuchtet die Küchenlampe.",
+  "kamera": "Nahaufnahme, Höhe etwa 1,10 m (Halshöhe der sitzenden Klara), 50 mm, Blende 1,8, knapp 1 m Abstand, schräg von vorn über Klaras rechte Schulter. Schärfe auf die Perlen.",
+  "licht": "Eine warme Lampe mit weichem Schirm schräg von oben auf Klaras rechter Seite. Hinten die eingeschaltete Küchenlampe unscharf im Bild. Von hinten ganz schwach blaues Licht als Kante auf Händen und Schultern.",
+  "w": 1912,
+  "h": 800
+ },
+ "01c": {
+  "datei": "szene_01c",
+  "zeigt": "Durch die Küchentür sieht man im warm beleuchteten Flur, wie Frank in Jacke Nora vor der offenen Haustür und dem blauen Nachthimmel fest umarmt, vorn rechts sitzt Eva dunkel und unscharf mit dem Rücken zu uns und schaut hin.",
+  "kamera": "Halbtotale durch den Türrahmen, Höhe 1,35 m, 42 mm, Blende 2, aus der linken hinteren Küchenecke, knapp 2 m hinter Eva und knapp 5 m vom Paar entfernt. Schärfe auf das Paar, Eva bleibt unscharf.",
+  "licht": "Warme Flurlampe von links oben auf das Paar. Draußen vor der Haustür ein blauer Baustrahler oder LED mit Blaufolie als Kante. In der Küche alles aus, höchstens eine schwache Lampe weit rechts, damit Kühlschrank und Evas Haarkante sichtbar bleiben.",
+  "w": 1912,
+  "h": 800
+ },
+ "02a": {
+  "datei": "szene_02a",
+  "zeigt": "Nora beugt sich am Werktisch über ein großes Blatt und streicht mit rotem Stift die Zahl 0,8 durch, darüber steht in Rot 0,6, und Richard sitzt neben ihr und schaut zu, zwischen Teller mit Essen, gelber Herztasse und Lampe.",
+  "kamera": "Halbnah über beide Schultern, Höhe 2 m, leicht nach unten, 36 mm, etwa 2,3 m entfernt. Schärfe auf den Zahlen.",
+  "licht": "Schreibtischlampe mit warmer Birne hinten rechts auf dem Tisch, auf das Blatt gerichtet. Hinter der Kamera ein LED-Strahler gegen die Wand oder ein weißes Laken gedreht, damit es weich und gemütlich wird.",
+  "w": 1912,
+  "h": 800
+ },
+ "02b": {
+  "datei": "szene_02b",
+  "zeigt": "Eine Hand kippt eine Glasschale mit steinhart gewordenem Blut, nichts läuft heraus. Rechts wachsen aus einer zweiten Schale schwarze Fäden über den Glasrand auf den Tisch, dahinter liegt die Spritze mit dem Etikett 0,8.",
+  "kamera": "Detail, etwa 20 cm über der Tischplatte, 39 mm, rund 50 cm entfernt, leicht nach unten. Mit kleiner Blende drehen, damit beide Schalen scharf sind.",
+  "licht": "Warme Schreibtischlampe von hinten rechts, damit Glasrand und Fäden glänzen. Vorne links ein weißes Blatt Papier als Aufheller.",
+  "w": 1912,
+  "h": 800
+ },
+ "03a": {
+  "datei": "szene_03a",
+  "zeigt": "Blick von der Rückbank eines parkenden Autos: Links sitzt Richard im hellen Hemd mit einem Brief auf dem Lenkrad, rechts hält ihm der silberhaarige Kessler im dunklen Mantel eine weiße Karte mit dem Aufdruck GENETIX hin, und hinter der verregneten Scheibe winkt Eva klein im einzigen hellen Fenster des Hauses.",
+  "kamera": "Halbnah von der Mitte der Rückbank, Höhe etwa 1,15 m (Augenhöhe der Sitzenden), Weitwinkel um 26 mm, knapp 1 m bis zur Karte. Blende etwa 3,2, Schärfe auf der Karte, das Haus bleibt weich. Kopfstützen vorher abnehmen.",
+  "licht": "Trüber Regentag als Hauptlicht durch die Scheiben. Je eine weiche LED-Fläche außen an beide Seitenfenster, schwach und leicht kühl. In Evas Küche eine kräftige warme Lampe hinter ihr. Regen notfalls mit dem Gartenschlauch auf die Frontscheibe.",
+  "w": 1912,
+  "h": 800
+ },
+ "04a": {
+  "datei": "szene_04a",
+  "zeigt": "In der sonnigen Küche dreht sich Eva mit roten Schuhen und einem Fuß in der Luft unter Richards erhobenem Arm, Nora filmt die beiden links mit dem Handy, eine Pfanne steht auf dem Herd und das Fenster wirft helle Sonnenfelder auf den Boden.",
+  "kamera": "Totale, Höhe 1,45 m, 31 mm, Blende 4, gut 4 m vor dem Paar, leicht nach unten geneigt, damit die Sonnenflecken am Boden im Bild sind.",
+  "licht": "Möglichst echte Sonne durchs Fenster, sonst ein starker Baustrahler von außen, steil von oben. Dazu eine große weiche Aufhellung von vorn, zum Beispiel ein LED-Strahler gegen ein weißes Laken. Etwas Nebel oder Dampf macht die Strahlen sichtbar.",
+  "w": 1912,
+  "h": 800
+ },
+ "04b": {
+  "datei": "szene_04b",
+  "zeigt": "In einer gefliesten ehemaligen Kantine bei kaltem Tageslicht stehen vorn von hinten Nora mit offenen Haaren und Kessler im schwarzen Mantel, der mit ausgestrecktem Arm in den Raum zeigt; dahinter räumt Lia grüne Pens in den weißen Kühlschrank, Susan mit Maske schaut auf ihr Tablet, und an der Tür warten die Wachen Daniel und Monica.",
+  "kamera": "Totale auf Augenhöhe (1,50 m), 27 mm, knapp 2,5 m hinter Nora und Kessler. Beide stehen links im Bild, rechts bleibt der Raum offen. Blende 4, damit auch die Wachen noch lesbar sind.",
+  "licht": "Hauptlicht ist das große Fenster links: am besten bei bedecktem Himmel drehen, sonst ein kalter Baustrahler von außen durch Backpapier oder weißes Laken. Zweite Lampe im Flur hinter der Tür. Deckenlicht aus.",
+  "w": 1912,
+  "h": 800
+ },
+ "05a": {
+  "datei": "szene_05a",
+  "zeigt": "Nachts im blaugrün beleuchteten Labor beugt sich Richard im hellen Hemd mit einem großen Blutfleck auf der Brust über den Metalltisch und schreibt auf ein weißes Blatt, während Kessler rechts lässig an der Tischkante lehnt und ihm zusieht; hinten sortiert Susan Pens neben dem grün leuchtenden Kühlschrank.",
+  "kamera": "Halbtotale über den Tisch, 1,40 m hoch, 33 mm, gut 2 m vor der Tischkante. Richard links der Mitte frontal, Kessler rechts groß angeschnitten von vorn. Schärfe auf Richards Hand und Brust.",
+  "licht": "Eine kaltweiße Röhre oder ein LED-Strahler mit türkiser Folie direkt über dem Tisch, sonst alles aus. Grüner LED-Streifen im Kühlschrank, eine kalte Lampe im Flur hinter der Tür rechts, blaues Licht vor dem Fenster.",
+  "w": 1912,
+  "h": 800
+ },
+ "06a": {
+  "datei": "szene_06a",
+  "zeigt": "Im Schlafzimmer brennt nachts nur die Nachttischlampe, Eva sitzt aufrecht an Kissen im Bett und drückt Richards Hand auf eine grüne Spritze mit dem Etikett 0,8, er sitzt mit tief gesenktem Kopf auf der Bettkante, davor steht ein Eimer am Boden.",
+  "kamera": "Halbtotale, Höhe 1,10 m, 32 mm, Blende 2,8, seitlich vom Bett, etwa 2,60 m Abstand, leicht nach unten geneigt. Schärfe auf Hände und Spritze.",
+  "licht": "Nachttischlampe mit warmer Birne als einzige sichtbare Quelle. Ein kleiner warmer Spot von oben nur auf Etikett und Hände. Blaue Folie am Fenster hinten rechts und ein Hauch Blau auf der Bettdecke.",
+  "w": 1912,
+  "h": 800
+ },
+ "07a": {
+  "datei": "szene_07a",
+  "zeigt": "Vom Boden neben dem Bett aus sieht man links groß Evas herabhängende Hand. Auf den Dielen liegt die leere Spritze mit dem Etikett 0,8. Hinten steht Nora erstarrt in der Tür, die Brötchentüte fällt ihr aus der Hand.",
+  "kamera": "Totale aus der Froschperspektive, Kamera fast am Boden (etwa 25 cm), 24 mm, Blende 5, direkt neben dem Kopfende, Blick an der Bettkante entlang zur Tür, knapp 4 m bis Nora. Schärfe auf Nora.",
+  "licht": "Morgensonne oder warmer Baustrahler durch ein Fenster rechts, tief und schräg, so dass Noras Gesicht im Schatten bleibt. Haustür hinter ihr offen, draußen hell. Ein kleiner Spot auf die Spritze, schwache kühle Aufhellung auf Evas Hand.",
+  "w": 1912,
+  "h": 800
+ },
+ "08a": {
+  "datei": "szene_08a",
+  "zeigt": "Nora steht im schwarzen Kleid an der Kellertreppe, eine Hand noch am Lichtschalter, die andere abwehrend erhoben. Richard sitzt mit schwarzen Adern an Händen, Hals und Gesicht an der Wand. Neben ihm auf dem Tisch liegen zwei grüne Pens und die volle Spritze.",
+  "kamera": "Totale, Höhe 1,30 m, 26 mm, knapp 3 m entfernt in der Raumecke gegenüber. Richard links vorn, Nora rechts hinten.",
+  "licht": "Kalte Leuchtstoffröhre oder LED-Röhre (6500 K) an der Decke zwischen beiden. Ein kalter LED-Strahler von oben auf Richard. Oben an der Treppe eine Lampe mit blauer Folie.",
+  "w": 1912,
+  "h": 800
+ },
+ "08b": {
+  "datei": "szene_08b",
+  "zeigt": "In schräg gekipptem Bild drückt Richard Nora gegen das Kellerregal, seine schwarze Hand hält ihren nackten Unterarm. Gläser, Kassetten und die Scherben der Tasse fliegen durch die Luft. Hinter seinem Kopf holt sie mit der grünen Spritze aus.",
+  "kamera": "Halbnah von der Seite, Höhe 1,15 m, leicht nach oben, 35 mm, etwa 2,5 m entfernt, Kamera rund 11 Grad gekippt. Am besten aus der Hand. Spritze ohne Nadel, die fliegenden Teile getrennt drehen.",
+  "licht": "Umgestoßene Schreibtischlampe links auf dem Tisch, warm. Kalter LED-Strahler von rechts oben auf Noras Hals und Gesicht. Kalte Röhre hinten an der Decke, damit sich beide von der Wand abheben.",
+  "w": 1912,
+  "h": 800
+ },
+ "08c": {
+  "datei": "szene_08c",
+  "zeigt": "Von schräg oben sieht man Nora am Boden vor dem Regal sitzen und den toten Richard im Arm halten, auf ihrem nackten Unterarm ist der schwarze Abdruck einer Hand, und neben den beiden liegen Scherben, ein wenig Blut und ein leuchtendes Handy.",
+  "kamera": "Halbtotale von schräg oben, Höhe gut 2 m (Trittleiter), 41 mm, etwa 2,5 m entfernt. Ganz ruhig vom Stativ, Schärfe auf dem Handabdruck.",
+  "licht": "Eine warme Lampe von links aus Tischhöhe. Rechts schwach ein kalter LED-Strahler, gegen die Decke gedreht. Das Handy leuchtet selbst, Helligkeit herunterdrehen.",
+  "w": 1912,
+  "h": 800
+ },
+ "09a": {
+  "datei": "szene_09a",
+  "zeigt": "Nora sitzt im schwarzen Kleid mit Blut am Hals auf dem Metalltisch, Kesslers schwarzer Mantel liegt um ihre Schultern, und Susan setzt einen grünen Pen an ihren von schwarzen Adern überzogenen Unterarm; hinten schließt Kessler im Anzug den hell grün leuchtenden, vollen Kühlschrank ab und schaut dabei zu ihr herüber.",
+  "kamera": "Halbtotale, 1,35 m hoch, 37 mm, knapp 3 m vor dem Tisch, leicht von rechts. Susan und Nora links, der Kühlschrank als heller Gegenpol rechts. Schärfe auf Noras Arm, Kessler leicht unscharf.",
+  "licht": "Türkise Röhre über dem Tisch, etwas schwächer als in Szene 5. Der Kühlschrank ist die zweite Lichtquelle: grüne LED-Streifen links und rechts innen, sie beleuchten auch Kessler von der Seite.",
+  "w": 1912,
+  "h": 800
+ },
+ "10a": {
+  "datei": "szene_10a",
+  "zeigt": "Nora kniet im Licht einer kleinen Lampe auf dem Kellerboden, vor ihr der Rekorder, die Scherben der gelben Tasse, ein Lappen, etwas Blut und das Grün aus den zerbrochenen Pens. In ihrer Hand leuchtet das Handy, eine schwarze Ader läuft bis in den Daumen auf dem Display.",
+  "kamera": "Halbnah schräg über ihre Schulter, Höhe 1,30 m, nach unten, 28 mm, gut 1 m entfernt. Schärfe auf dem Daumen.",
+  "licht": "Kleine Lampe mit warmer Birne links hinten auf dem Boden. Das Handy leuchtet ihr ins Gesicht. Von hinten rechts sehr schwach eine Lampe mit blauer Folie für die Kante am Rücken.",
+  "w": 1912,
+  "h": 800
+ },
+ "11a": {
+  "datei": "szene_11a",
+  "zeigt": "Groß im Vordergrund zieht Nora mit strengem Dutt, weißem Kittel und weißen Handschuhen eine Spritze aus einem Fläschchen randvoll mit leuchtend grüner Flüssigkeit auf und schaut dabei an ihr vorbei auf das Handy, das Kessler hinten den beiden Gästen hinhält: der Vorständin mit rotem Kopftuch und dem Vorstand mit Sektglas, vor ihnen der gedeckte Metalltisch mit Sekt.",
+  "kamera": "Nah an den Händen, etwa 85 cm Abstand, 1,45 m hoch, 24 mm, über die vordere Tischkante. Spritze rechts der Mitte im Vordergrund, Nora im Profil am rechten Rand, Gäste und Handy links hinten. Schärfe auf der Spritze.",
+  "licht": "Grundlicht für die ganze Szene 11: türkise Röhre über dem Tisch, grüner LED-Streifen im offenen Kühlschrank, kalte Lampe im Flur. Zusätzlich ein kleiner kalter Spot von vorn oben auf die Spritze. Das Handy leuchtet als Einziges warm auf die Gesichter der Gäste.",
+  "w": 1912,
+  "h": 800
+ },
+ "11b": {
+  "datei": "szene_11b",
+  "zeigt": "Die Vorständin liegt mit steif ausgestreckten Armen über dem Metalltisch, Sekt läuft über die Kante, aber kein Blut. Neben ihr sackt der Vorstand weg. Kessler weicht mit erhobenen Händen zum offenen Kühlschrank zurück, rechts steht Lilith ganz ruhig mit der leeren Spritze.",
+  "kamera": "Halbtotale frontal auf die lange Tischseite, 1,50 m hoch, 31 mm, 2 m vor der Tischkante. Der Tisch füllt die ganze Breite, Lilith steht rechts vorn als ruhiger Pol. Stativ, kein Schwenk.",
+  "licht": "Genau wie 11a, nichts umbauen. Die Röhre über dem Tisch spiegelt sich in Sekt und Blut, der offene Kühlschrank leuchtet hinter Kessler grün.",
+  "w": 1912,
+  "h": 800
+ },
+ "11c": {
+  "datei": "szene_11c",
+  "zeigt": "Kessler schlägt mit der Faust gegen die Glastür des verschlossenen Kühlschranks voller grüner Pens, auf seiner Wange vier schwarze Streifen, am Hals schwarze Adern; links vorn steht Lilith von hinten im weißen Kittel und hält den Schlüsselbund in ihrer schwarz verfärbten nackten Hand, rechts hinten zielt Daniel mit der Pistole auf ihn.",
+  "kamera": "Halbnah über Liliths rechte Schulter, 1,35 m hoch, 27 mm, Kamera steht über dem Tisch (Stativ davor, Arm darüber). Von links nach rechts: Schlüsselhand, Kessler, Pistole. Schärfe zwischen Hand und Kessler.",
+  "licht": "Gleiches Licht wie 11a und 11b. Dazu ein enger kalter Spot auf Liliths Hand und einer auf Kesslers Wange. Der geschlossene Kühlschrank leuchtet als grüner Hintergrund für die Schlüssel, Daniel steht dunkel vor dem hellen Flur.",
+  "w": 1912,
+  "h": 800
+ },
+ "11d": {
+  "datei": "szene_11d",
+  "zeigt": "Nach dem Schuss sitzt Kessler tot an der Fliesenwand, über ihm eine breite Blutspur; in der Bildmitte steht Lilith im weißen Kittel vor dem grün leuchtenden Kühlschrank und hält das warm leuchtende Handy hoch, während Susan von links und Daniel mit gesenkter Pistole und Monica von rechts zu ihr schauen, vorn links liegt die tote Vorständin über dem Tisch.",
+  "kamera": "Totale frontal zur Rückwand, 1,35 m hoch, 32 mm, etwa 3,70 m vor Lilith, rechts am Tischende vorbei. Tisch mit der Toten angeschnitten links vorn, Tür mit den Wachen rechts. Schärfe auf Lilith.",
+  "licht": "Gleiches Licht wie 11a bis 11c. Zusätzlich ein kalter Strahler von schräg oben auf Lilith, damit der Kittel das Hellste im Raum ist, und ein schwächerer auf Wand und Kessler. Das Handy ist der einzige warme Punkt.",
+  "w": 1912,
+  "h": 800
+ },
+ "12a": {
+  "datei": "szene_12a",
+  "zeigt": "Nachts auf einem Kieshof am Waldrand kniet Frank mit halb erhobenen Händen, Daniel hält ihm von hinten eine Pistole an den Kopf, rechts streckt Lilith im weißen Kittel abwehrend die Hand aus, dahinter steht ein heller Kleinbus mit offener Schiebetür und Monica, vorn liegen ein umgefallenes Fahrrad und ein leuchtendes Handy.",
+  "kamera": "Totale von vorn, Höhe etwa 1 m (Brusthöhe des Knienden), 32 mm, rund 5 m vor Frank. Schärfe auf Franks Kopf. Zwischen Frank und Lilith gut 1 m Luft lassen.",
+  "licht": "Abblendlicht des Busses von hinten links als Hauptlicht, dazu Nebelmaschine, damit man den Kegel sieht. Ein LED-Strahler mit blauer Folie hoch von rechts hinten als Mondlicht. Vorn links eine schwache blaue Fläche zum Aufhellen. Im Bus eine kleine warme Leuchte an der Decke.",
+  "w": 1912,
+  "h": 800
+ },
+ "13a": {
+  "datei": "szene_13a",
+  "zeigt": "In einem kalt beleuchteten gefliesten Flur liegt Frank im OP-Hemd auf einer Bank und streckt die Hand in den leeren Raum. Gegenüber sitzt Lilith im weißen Kittel am Boden, zieht den Ärmel über ihre Hand und nimmt seine nicht.",
+  "kamera": "Totale vom Ende des Flurs, genau in der Mitte, Höhe 1,10 m, leicht nach unten geneigt, 32 mm, etwa 3 m bis zu den beiden. Blende 4. Frank am linken, Lilith am rechten Bildrand, die Mitte bleibt leer.",
+  "licht": "Eine kaltweiße Röhre an der Decke genau zwischen den beiden, mit leicht grüner Folie. Hinten durch die offene Tür ein Baustrahler mit blauer Folie als Nacht. Ein kleiner Spot auf den Kittel am Haken. Leichter Nebel.",
+  "w": 1912,
+  "h": 800
+ },
+ "13b": {
+  "datei": "szene_13b",
+  "zeigt": "Auf einem Metalltisch steht ein Tablett mit einer grün leuchtenden Spritze, Susans rechte Hand legt gerade eine zweite daneben, in der linken hält sie schon eine dritte, hinten hängen unscharf eine Wanduhr und ein leeres hellblaues OP-Hemd.",
+  "kamera": "Nah, schräg über die Tischecke, etwa 20 cm über der Tischplatte, 31 mm, rund 80 cm bis zum Tablett. Blende offen (2,4), Schärfe auf den Spritzen. Susans Kopf bleibt außerhalb des Bildes.",
+  "licht": "Ein Klemmspot mit blaugrüner Folie von oben auf das Tablett. Eine schwache kalte LED-Fläche von links vorn für die Hände. Ein zweiter kleiner Spot mit gleicher Folie auf Uhr und OP-Hemd. Spritzen mit etwas Tonic Water oder Leuchtfarbe unter Schwarzlicht zum Leuchten bringen.",
+  "w": 1912,
+  "h": 800
+ },
+ "14a": {
+  "datei": "szene_14a",
+  "zeigt": "Durch die nasse Frontscheibe sieht man Lilith ohne Kittel auf dem Beifahrersitz, in ihrem Schoß das umgedrehte Handy mit hellem Lichtrand. Daniel sitzt am Steuer, vor ihm liegt seine Pistole auf dem Armaturenbrett. Monica sitzt im Dunkeln dahinter. Alle schauen hoch zum Haus.",
+  "kamera": "Halbnah von außen durch die Frontscheibe, Kamera vor der Motorhaube auf 1,80 m, leicht nach unten geneigt, 44 mm, etwa 3 m bis zu den Gesichtern. Schärfe auf Lilith. Polfilter gegen Spiegelungen.",
+  "licht": "Ein enger kaltweißer LED-Strahler schräg von vorn auf etwa 3 m Höhe, nur auf die Gesichter, als Straßenlaterne. Zwei schwache blaue Leuchten außen an den Seitenfenstern. Unter dem Handy ein kleines LED-Streifchen, damit der Rand deutlich leuchtet.",
+  "w": 1912,
+  "h": 800
+ },
+ "14b": {
+  "datei": "szene_14b",
+  "zeigt": "Nächtliche Wohnstraße: Links ragt groß der Kleinbus mit rotem Rücklicht und offener Schiebetür ins Bild, eine Wache geht schon auf das Haus zu, die zweite steigt gerade aus, und oben zieht Klara mit heller Perlenkette die Flügel des einzigen beleuchteten Fensters zu.",
+  "kamera": "Totale aus Froschperspektive, 30 cm über dem Asphalt neben dem Heck des Busses, leicht nach oben geneigt, 22 mm, gut 3 m hinter der vorderen Wache. Blende 5,6. Das helle Fenster im rechten Bilddrittel.",
+  "licht": "Einzige warme Lampe im Zimmer hinter Klara, dazu eine kleine Leuchte innen über dem Fenster für ihr Gesicht. Draußen ein kaltweißer Strahler hoch von rechts als Laterne. Rücklicht des Busses an, mit roter LED verstärken. Straße vorher nass machen.",
+  "w": 1912,
+  "h": 800
+ }
+}
