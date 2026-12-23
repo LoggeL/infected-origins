@@ -23,11 +23,23 @@
   }
 
   function oeffne(i) {
+    if (film) { film.pause(); }
     zeige(i);
     buehne.showModal();
   }
 
+  var film = document.querySelector("#film video");
+
   document.addEventListener("click", function (e) {
+    var z = e.target.closest("[data-zeit]");
+    if (z && film) {
+      e.preventDefault();
+      if (z.tagName !== "A" || film.ended) { film.currentTime = Number(z.dataset.zeit); }
+      film.scrollIntoView({ block: "center" });
+      film.focus({ preventScroll: true });
+      film.play().catch(function () {});
+      return;
+    }
     var k = e.target.closest("[data-bild], [data-zeigen], [data-weg], [data-zu]");
     if (!k) { if (e.target === bild) { zeige(jetzt + 1); } return; }
     if (k.hasAttribute("data-zu")) { buehne.close(); }

@@ -19,6 +19,15 @@
 .teil__kopf h2 { margin: 0; font-size: clamp(1.8rem, 1.3rem + 2vw, 2.9rem); font-weight: 500; line-height: 1.12; text-wrap: balance; }
 .teil__kopf p { margin: 0.8rem 0 0; color: var(--color-ink-muted); }
 
+.film { scroll-margin-block-start: 0; }
+.film video { display: block; inline-size: 100%; block-size: auto; aspect-ratio: 16 / 9; background: #000; border-radius: var(--radius-small); }
+.film video:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.kapitel { list-style: none; margin: 1.2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 0 1.5rem; }
+.kapitel button { inline-size: 100%; min-block-size: 2.75rem; padding: 0.35rem 0; border: 0; background: none; color: var(--color-ink-muted); font: inherit; text-align: start; cursor: pointer; }
+.kapitel button:hover { color: var(--color-ink); }
+.kapitel button:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+.kapitel span { display: inline-block; min-inline-size: 3.2rem; color: var(--color-warm); font-variant-numeric: tabular-nums; }
+
 .regel { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.75rem; }
 .regel img { display: block; inline-size: 100%; block-size: auto; aspect-ratio: 9 / 8; object-fit: cover; object-position: 50% 45%; border-radius: var(--radius-small); }
 .regel h3 { margin: 1rem 0 0.3rem; font-size: 1.2rem; font-weight: 600; line-height: 1.3; }
@@ -95,3 +104,9 @@
 .buehne button:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
 @media (max-width: 47.99rem) { .buehne__leiste { flex-direction: column; align-items: stretch; gap: 0.8rem; } .buehne__satz { font-size: 0.95rem; } .buehne__tasten { justify-content: end; } }
 @media (prefers-reduced-motion: reduce) { .frame img { transition: none; } }
+/* Drei Menüpunkte neben dem Namen passen auf schmale Handys nur enger gesetzt */
+@media (max-width: 30rem) {
+  .site-brand { letter-spacing: 0.06em; }
+  .site-nav ul { gap: 0; justify-content: flex-start; }
+  .site-nav a { padding-inline: 0.45rem; letter-spacing: 0.03em; }
+}

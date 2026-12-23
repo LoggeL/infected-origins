@@ -16,7 +16,7 @@
     <div class="site-header__inner">
       <a class="site-brand" href="index.html">Infected <span>Origins</span></a>
       <nav class="site-nav" aria-label="Hauptnavigation">
-        <ul><li><a href="index.html" aria-current="page">Geschichte</a></li><li><a href="screenplay/infected-origins-v5.html">Drehbuch</a></li></ul>
+        <ul><li><a href="index.html" aria-current="page">Geschichte</a></li><li><a href="index.html#film">Film</a></li><li><a href="screenplay/infected-origins-v5.html">Drehbuch</a></li></ul>
       </nav>
     </div>
   </header>
@@ -29,10 +29,17 @@
         <p class="auf__unter">Das Prequel zu INFECTED</p>
         <p class="auf__log">Ein Arzt bricht jede Regel, um seine sterbende Frau zu retten, und verliert sie dabei. Seine Tochter Nora steckt sich an ihm an. Um zu überleben, macht sie genau da weiter, wo er aufgehört hat. Am Ende heißt sie Lilith.</p>
         <div class="hero__actions">
-          <button class="btn" type="button" data-zeigen>Als Bildfolge zeigen</button>
+          <a class="btn" href="#film" data-zeit="0">Film ansehen</a>
+          <button class="btn ghost" type="button" data-zeigen>Als Bildfolge zeigen</button>
           <a class="btn ghost" href="screenplay/infected-origins-v5.html">Drehbuch lesen</a>
         </div>
       </div>
+    </section>
+
+    <section class="teil film" id="film" aria-labelledby="film-t">
+      <header class="teil__kopf"><h2 id="film-t">Der ganze Film</h2><p>Knapp 24 Minuten, ab 18. Gesichtslose Figuren, keine Stimmen: Was gesagt wird, steht unten im Bild.</p></header>
+      <video controls playsinline preload="metadata" width="1280" height="720" poster="assets/v5/film-poster.webp" src="assets/v5/infected-origins-v5.mp4" aria-label="INFECTED ORIGINS, der ganze Film"></video>
+      <ol class="kapitel" aria-label="Zu einer Szene springen"><li><button type="button" data-zeit="0.1"><span>0:00</span> Prolog: Versuch 47</button></li><li><button type="button" data-zeit="40.2"><span>0:40</span> 1. Die Kette</button></li><li><button type="button" data-zeit="167.6"><span>2:47</span> 2. 0,8 oder 0,6</button></li><li><button type="button" data-zeit="249.9"><span>4:09</span> 3. Ein Mann steigt ein</button></li><li><button type="button" data-zeit="314.1"><span>5:14</span> 4. Drei gute Wochen</button></li><li><button type="button" data-zeit="388.6"><span>6:28</span> 5. Zwei Namen</button></li><li><button type="button" data-zeit="487.4"><span>8:07</span> 6. Dass du nicht</button></li><li><button type="button" data-zeit="585"><span>9:45</span> 7. Brötchen</button></li><li><button type="button" data-zeit="630.1"><span>10:30</span> 8. Lass das Licht aus</button></li><li><button type="button" data-zeit="794.1"><span>13:14</span> 9. Jeden Tag einen</button></li><li><button type="button" data-zeit="908.4"><span>15:08</span> 10. Eins, eins, null</button></li><li><button type="button" data-zeit="969.4"><span>16:09</span> 11. Der Vorstand</button></li><li><button type="button" data-zeit="1149.7"><span>19:09</span> 12. Es geht auch anders</button></li><li><button type="button" data-zeit="1232.9"><span>20:32</span> 13. Gib mir die Hand</button></li><li><button type="button" data-zeit="1348.4"><span>22:28</span> 14. Holt sie</button></li></ol>
     </section>
 
     <section class="teil" aria-labelledby="regel-t">

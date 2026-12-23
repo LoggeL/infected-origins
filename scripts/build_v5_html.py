@@ -66,6 +66,10 @@ ZITATE = {0: ("RICHARD", "Also ich zuerst"), 1: ("EVA", "Doch. Ich nehm"), 2: ("
 BILDSATZ = {"01c": ("FRANK", "Ja, ich weiß."), "11b": ("VORSTAND", "Gibt das"), "11c": ("KESSLER", "Machen Sie auf."), "11d": ("NORA", "Lilith."),
             "13b": ("LIA", "Sie hat doch"), "14b": ("LILITH", "Holt sie.")}
 
+# Wo jede Szene im Film anfängt (Sekunden), Szene 0 ist der Prolog. Nach einem neuen Schnitt anpassen.
+FILM = "assets/v5/infected-origins-v5.mp4"
+FILMSTART = [0.1, 40.2, 167.6, 249.9, 314.1, 388.6, 487.4, 585.0, 630.1, 794.1, 908.4, 969.4, 1149.7, 1232.9, 1348.4]
+
 REGEL = [
     ("taeglich", "Jeden Tag ein wenig", "Das heilt. Aber nur ein paar Wochen, dann braucht man etwas Stärkeres. So geht es Eva und Nora."),
     ("aufhoeren", "Aufhören", "Man wird schwarz, ist nicht mehr man selbst und steckt jeden an, den man anfasst. So geht es Richard und später Frank."),
@@ -134,7 +138,7 @@ def kopf(titel, beschreibung, aktiv, pfad=""):
     <div class="site-header__inner">
       <a class="site-brand" href="{pfad}index.html">Infected <span>Origins</span></a>
       <nav class="site-nav" aria-label="Hauptnavigation">
-        <ul>{link("index.html", "Geschichte", "start")}{link("screenplay/infected-origins-v5.html", "Drehbuch", "buch")}</ul>
+        <ul>{link("index.html", "Geschichte", "start")}{link("index.html#film", "Film", "film")}{link("screenplay/infected-origins-v5.html", "Drehbuch", "buch")}</ul>
       </nav>
     </div>
   </header>
@@ -185,6 +189,8 @@ def start():
     figuren = "".join(f"<li>{inline(re.sub(r' — ', ' ', z[2:], count=1))}</li>" for z in abschnitt("Figuren").splitlines() if z.startswith("- "))
     plan = abschnitt("Drehplan für ein langes Wochenende")
     absaetze = [inline(" ".join(p.split())) for p in re.split(r"\n\s*\n", plan) if p.strip() and not p.lstrip().startswith("|")]
+    kapitel = "".join(f'<li><button type="button" data-zeit="{s:g}"><span>{int(s) // 60}:{int(s) % 60:02d}</span> {f"{nr}. " if nr else "Prolog: "}{E(SZENEN[nr][1])}</button></li>' for nr, s in enumerate(FILMSTART))
+
     def bildsatz(nr, i, n):
         if i == 0:
             return SZENEN[nr][2]
@@ -204,10 +210,17 @@ def start():
         <p class="auf__unter">Das Prequel zu INFECTED</p>
         <p class="auf__log">{logline}</p>
         <div class="hero__actions">
-          <button class="btn" type="button" data-zeigen>Als Bildfolge zeigen</button>
+          <a class="btn" href="#film" data-zeit="0">Film ansehen</a>
+          <button class="btn ghost" type="button" data-zeigen>Als Bildfolge zeigen</button>
           <a class="btn ghost" href="screenplay/infected-origins-v5.html">Drehbuch lesen</a>
         </div>
       </div>
+    </section>
+
+    <section class="teil film" id="film" aria-labelledby="film-t">
+      <header class="teil__kopf"><h2 id="film-t">Der ganze Film</h2><p>Knapp 24 Minuten, ab 18. Gesichtslose Figuren, keine Stimmen: Was gesagt wird, steht unten im Bild.</p></header>
+      <video controls playsinline preload="metadata" width="1280" height="720" poster="assets/v5/film-poster.webp" src="{FILM}" aria-label="INFECTED ORIGINS, der ganze Film"></video>
+      <ol class="kapitel" aria-label="Zu einer Szene springen">{kapitel}</ol>
     </section>
 
     <section class="teil" aria-labelledby="regel-t">
