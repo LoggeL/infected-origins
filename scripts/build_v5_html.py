@@ -67,8 +67,8 @@ BILDSATZ = {"01c": ("FRANK", "Ja, ich weiß."), "11b": ("VORSTAND", "Gibt das"),
             "13b": ("LIA", "Sie hat doch"), "14b": ("LILITH", "Holt sie.")}
 
 # Wo jede Szene im Film anfängt (Sekunden), Szene 0 ist der Prolog. Nach einem neuen Schnitt anpassen.
-FILM = "assets/v5/infected-origins-v5.mp4"
-FILMSTART = [0.1, 40.2, 167.6, 249.9, 314.1, 388.6, 487.4, 585.0, 630.1, 794.1, 908.4, 969.4, 1149.7, 1232.9, 1348.4]
+FILM = "assets/v5/infected-origins-v5.mp4?v=2"          # Zahl bei jedem neuen Film erhöhen, sonst zeigen Browser noch den alten
+FILMSTART = [0.1, 34.5, 95.4, 150.2, 186.8, 228, 275.8, 330.4, 358, 444, 498.2, 536.2, 649.7, 701.7, 754.5]
 
 REGEL = [
     ("taeglich", "Jeden Tag ein wenig", "Das heilt. Aber nur ein paar Wochen, dann braucht man etwas Stärkeres. So geht es Eva und Nora."),
@@ -218,8 +218,8 @@ def start():
     </section>
 
     <section class="teil film" id="film" aria-labelledby="film-t">
-      <header class="teil__kopf"><h2 id="film-t">Der ganze Film</h2><p>Knapp 24 Minuten, ab 18. Gesichtslose Figuren, keine Stimmen: Was gesagt wird, steht unten im Bild.</p></header>
-      <video controls playsinline preload="metadata" width="1280" height="720" poster="assets/v5/film-poster.webp" src="{FILM}" aria-label="INFECTED ORIGINS, der ganze Film"></video>
+      <header class="teil__kopf"><h2 id="film-t">Der ganze Film</h2><p>Gut 13 Minuten, ab 18, am besten mit Kopfhörern. Alle Rollen sind mit künstlichen Stimmen vertont, der Text steht zusätzlich unten im Bild.</p></header>
+      <video controls playsinline preload="metadata" width="1280" height="720" poster="assets/v5/film-poster.webp?v=2" src="{FILM}" aria-label="INFECTED ORIGINS, der ganze Film"></video>
       <ol class="kapitel" aria-label="Zu einer Szene springen">{kapitel}</ol>
     </section>
 
